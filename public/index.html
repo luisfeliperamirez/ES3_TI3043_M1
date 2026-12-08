@@ -85,6 +85,7 @@
         <p class="help-text">Registre una mascota para vincularla al tutor autenticado. El sistema asignará su identificador.</p>
 
         <form id="form-registrar-mascota" class="form-grid">
+
           <div class="form-group">
             <label for="mascota-especie">Especie</label>
             <select id="mascota-especie" name="especie" required>
@@ -93,6 +94,7 @@
               <option value="gato">Gato</option>
             </select>
           </div>
+
           <div class="form-group">
             <label for="mascota-raza">Raza</label>
             <input type="text" id="mascota-raza" name="raza" required>
@@ -101,10 +103,17 @@
             <label for="mascota-nombre">Nombre</label>
             <input type="text" id="mascota-nombre" name="nombre" required>
           </div>
+
           <div class="form-group">
             <label for="mascota-sexo">Sexo</label>
-            <input type="text" id="mascota-sexo" name="sexo" required>
+            <select id="mascota-sexo" name="sexo" required>
+              <option value="">Seleccione el sexo de la mascota</option>
+              <option value="macho">Macho</option>
+              <option value="hembra">Hembra</option>
+            </select>
           </div>
+
+
           <div class="form-group">
             <label for="mascota-fecha-nacimiento">Fecha estimada de nacimiento</label>
             <input type="date" id="mascota-fecha-nacimiento" name="fechaNacimientoEstimada" required>
@@ -186,10 +195,16 @@
               <label for="hu03-nombre">Nombre del animal</label>
               <input type="text" id="hu03-nombre" placeholder="Ej: Negrito" required>
             </div>
+
             <div class="form-group">
-              <label for="hu03-especie">Especie</label>
-              <input type="text" id="hu03-especie" placeholder="Ej: Perro o gato" required>
+            <label for="hu03-especie">Especie</label>
+            <select id="hu03-especie" name="hu03-especie" required>
+              <option value="">Seleccione una especie</option>
+              <option value="perro">Perro</option>
+              <option value="gato">Gato</option>
+            </select>
             </div>
+
             <div class="form-group">
               <label for="hu03-raza">Raza (o escriba Mestizo)</label>
               <input type="text" id="hu03-raza" placeholder="Ej: Mestizo" required>
@@ -198,10 +213,16 @@
               <label for="hu03-raza-observada">Raza observada (si es mestizo)</label>
               <input type="text" id="hu03-raza-observada" placeholder="Ej: Mestizo mediano pelaje negro">
             </div>
+
             <div class="form-group">
-              <label for="hu03-sexo">Sexo</label>
-              <input type="text" id="hu03-sexo" placeholder="Ej: Macho" required>
+            <label for="hu03-sexo">Sexo</label>
+            <select id="hu03-sexo" name="hu03-sexo" required>
+              <option value="">Seleccione el sexo del animal comunitario</option>
+              <option value="macho">Macho</option>
+              <option value="hembra">Hembra</option>
+            </select>
             </div>
+
             <div class="form-group">
               <label for="hu03-edad">Edad aproximada (años)</label>
               <input type="number" id="hu03-edad" min="0" max="50" placeholder="Ej: 3" required>
