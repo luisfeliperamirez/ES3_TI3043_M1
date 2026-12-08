@@ -56,7 +56,7 @@
           </div>
           <div class="form-group full-width">
             <label for="tutor-direccion">Dirección en Antofagasta</label>
-            <input type="text" id="tutor-direccion" placeholder="Ej: Av. Brasil 1234" required>
+            <input type="text" id="tutor-direccion" maxlength="100" placeholder="Ej: Av. Brasil 1234" required>
           </div>
           <div class="form-group">
             <label for="tutor-telefono">Teléfono</label>
@@ -64,7 +64,7 @@
           </div>
           <div class="form-group">
             <label for="tutor-correo">Correo electrónico</label>
-            <input type="email" id="tutor-correo" placeholder="vecino@correo.cl" required>
+            <input type="email" id="tutor-correo" maxlength="300" placeholder="vecino@correo.cl" required>
           </div>
           <div class="form-actions full-width">
             <button type="submit" class="btn btn-primary">Guardar Ficha de Tutor</button>
@@ -97,11 +97,11 @@
 
           <div class="form-group">
             <label for="mascota-raza">Raza</label>
-            <input type="text" id="mascota-raza" name="raza" required>
+            <input type="text" id="mascota-raza" maxlength="30" name="raza" required>
           </div>
           <div class="form-group">
             <label for="mascota-nombre">Nombre</label>
-            <input type="text" id="mascota-nombre" name="nombre" required>
+            <input type="text" id="mascota-nombre" maxlength="100" name="nombre" required>
           </div>
 
           <div class="form-group">
@@ -120,7 +120,7 @@
           </div>
           <div class="form-group">
             <label for="mascota-color">Color</label>
-            <input type="text" id="mascota-color" name="color" required>
+            <input type="text" id="mascota-color" maxlength="30" name="color" required>
           </div>
           <div class="form-actions full-width">
             <button type="submit" class="btn btn-primary">Registrar Mascota</button>
@@ -140,7 +140,7 @@
         <form id="form-registrar-defuncion" class="form-grid">
           <div class="form-group">
             <label for="defuncion-animal-id">ID del animal</label>
-            <input type="text" id="defuncion-animal-id" name="animalId" placeholder="Ej: A-000123" required>
+            <input type="text" id="defuncion-animal-id" maxlength="8" name="animalId" placeholder="Ej: A-000123" required>
           </div>
           <div class="form-group">
             <label for="defuncion-fecha">Fecha de defunción</label>
@@ -148,7 +148,7 @@
           </div>
           <div class="form-group full-width">
             <label for="defuncion-causa">Causa (opcional)</label>
-            <input type="text" id="defuncion-causa" name="causaDefuncion">
+            <input type="text" id="defuncion-causa" maxlength="300" name="causaDefuncion">
           </div>
           <div class="form-actions full-width">
             <button type="submit" class="btn btn-primary">Registrar fallecimiento</button>
@@ -189,11 +189,11 @@
             </div>
             <div class="form-group">
               <label for="hu03-sector">Sector / Junta de Vecinos</label>
-              <input type="text" id="hu03-sector" placeholder="Ej: Junta de Vecinos Playa Blanca" required>
+              <input type="text" id="hu03-sector" maxlength="20" placeholder="Ej: Junta de Vecinos Playa Blanca" required>
             </div>
             <div class="form-group">
               <label for="hu03-nombre">Nombre del animal</label>
-              <input type="text" id="hu03-nombre" placeholder="Ej: Negrito" required>
+              <input type="text" id="hu03-nombre" maxlength="50" placeholder="Ej: Negrito" required>
             </div>
 
             <div class="form-group">
@@ -207,11 +207,11 @@
 
             <div class="form-group">
               <label for="hu03-raza">Raza (o escriba Mestizo)</label>
-              <input type="text" id="hu03-raza" placeholder="Ej: Mestizo" required>
+              <input type="text" id="hu03-raza" maxlength="30" placeholder="Ej: Mestizo" required>
             </div>
             <div class="form-group">
               <label for="hu03-raza-observada">Raza observada (si es mestizo)</label>
-              <input type="text" id="hu03-raza-observada" placeholder="Ej: Mestizo mediano pelaje negro">
+              <input type="text" id="hu03-raza-observada" maxlength="30" placeholder="Ej: Mestizo mediano pelaje negro">
             </div>
 
             <div class="form-group">
@@ -229,7 +229,7 @@
             </div>
             <div class="form-group full-width">
               <label for="hu03-color">Color</label>
-              <input type="text" id="hu03-color" placeholder="Ej: Negro con pecho blanco" required>
+              <input type="text" id="hu03-color" maxlength="20" placeholder="Ej: Negro con pecho blanco" required>
             </div>
             <div class="form-actions full-width">
               <button type="submit" class="btn btn-primary">Inscribir Animal Comunitario</button>
@@ -297,7 +297,7 @@
         <form id="form-hu05-buscar" class="form-grid">
           <div class="form-group">
             <label for="hu05-animal-id">Identificador (animalId)</label>
-            <input type="text" id="hu05-animal-id" placeholder="Ej: A-000001" required>
+            <input type="text" id="hu05-animal-id" maxlength="8" placeholder="Ej: A-000001" required>
           </div>
           <div class="form-actions">
             <button type="submit" class="btn btn-primary">Consultar Animal</button>
