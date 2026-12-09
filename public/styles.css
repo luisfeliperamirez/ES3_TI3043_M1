@@ -11,7 +11,7 @@
 * {
   box-sizing: border-box;
   margin: 0;
-  padding: 0;
+ 
   font-family: system-ui, -apple-system, sans-serif;
 }
 
@@ -19,6 +19,9 @@ body {
   background-color: var(--fondo);
   color: var(--negro);
   line-height: 1.5;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
 }
 
 .container {
@@ -203,4 +206,52 @@ body {
   .form-grid {
     grid-template-columns: 1fr;
   }
+}
+
+select{
+
+  appearance: base-select;
+  background-color:white;
+  width: 400px;
+  height: 40px;
+  border-color:#cccccc;
+  
+
+}
+
+::picker(select) {
+  appearance: base-select;
+}
+
+select::picker-icon {
+  
+  width: 20px;
+  align-content: center;
+  transition: 150ms ease;
+
+}
+
+select:open::picker-icon{
+
+  
+  width: 30px;
+  color:#c8102e;
+
+
+}
+
+select option {
+
+    padding: .25em;
+
+}
+
+select option:checked{
+  background-color: var(--line-color);
+}
+
+select option::checkmark {
+
+  content: "☑️";
+
 }
