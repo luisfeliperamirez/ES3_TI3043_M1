@@ -21,7 +21,7 @@ document.getElementById('form-hu05-buscar').addEventListener('submit', async (e)
       return;
     }
 
-    mostrarAlerta(alerta, `Animal ${data.animalId} encontrado (HTTP 200)`, false);
+    mostrarAlerta(alerta, `Se ha encontrado su animal con ID ''${data.animalId}''.`, false);
     preJson.textContent = JSON.stringify(data, null, 2);
     cajaResultado.classList.remove('hidden');
   } catch (err) {

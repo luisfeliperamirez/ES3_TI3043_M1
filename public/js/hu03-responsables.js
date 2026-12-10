@@ -71,7 +71,7 @@ document.getElementById('form-hu03').addEventListener('submit', async (e) => {
       return;
     }
 
-    mostrarAlerta(alerta, `Animal comunitario inscrito con ID ${data.animalId} (HTTP ${res.status})`, false);
+    mostrarAlerta(alerta, `¡Animal comunitario inscrito! Su ID es la siguiente: ''${data.animalId}''`, false);
     preJson.textContent = JSON.stringify(data, null, 2);
     cajaResultado.classList.remove('hidden');
   } catch (err) {

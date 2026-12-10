@@ -94,6 +94,15 @@ select {
   font-size: 0.95rem;
 }
 
+.topbar-content > div:first-child {
+  min-width: 0;
+}
+
+.sesion-box,
+.brand-mark {
+  flex-shrink: 0;
+}
+
 .card {
   margin-bottom: 1.5rem;
   padding: clamp(1.15rem, 3vw, 1.75rem);
@@ -181,6 +190,23 @@ select {
   align-items: center;
   gap: 0.75rem;
   margin-top: 0.35rem;
+}
+
+.comunitario-check {
+  margin-bottom: 1rem;
+}
+
+.requisitos-comunitarios {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  border-color: #94a3b8;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.requisitos-comunitarios ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.25rem;
 }
 
 .btn {

@@ -12,7 +12,7 @@
     <div class="container topbar-content">
       <div>
         <h1>Tenencia Responsable · Antofagasta</h1>
-        <p class="subtitle">Módulo 1: Registro de Animales y Tutores</p>
+        <p class="subtitle">Sistema municipal de tenencia responsable de mascotas.</p>
       </div>
       <div id="sesion-info" class="sesion-box hidden">
         <span id="usuario-activo"></span>
@@ -30,8 +30,8 @@
 
   <main class="container">
     <section id="seccion-login" class="card">
-      <h2>Iniciar sesión con el Núcleo</h2>
-      <p class="help-text">Utilice un usuario de prueba del núcleo.</p>
+      <h2>Inicio de Sesión</h2>
+      <p class="help-text">Ingrese su RUT y su contraseña.</p>
       <form id="form-login" class="form-grid">
         <div class="form-group">
           <label for="login-rut">RUT</label>
@@ -50,7 +50,7 @@
 
     <section id="panel-modulo" class="hidden">
       <div class="card">
-        <h2>HU-01 · Registro de Datos Personales del Tutor</h2>
+        <h2>Registro de Datos Personales del Tutor</h2>
         <p class="help-text">Complete sus datos de contacto en Antofagasta para habilitar la inscripción de mascotas.</p>
 
         <form id="form-hu01" class="form-grid">
@@ -170,10 +170,10 @@
       </div>
 
       <div class="card">
-        <h2>HU-03 · Inscripción de Animal Comunitario</h2>
+        <h2>Inscripción de Animal Comunitario</h2>
         <p class="help-text">Marque la casilla para desplegar los requisitos y el formulario de inscripción comunitaria.</p>
 
-        <div class="form-group full-width" style="margin-bottom: 1rem;">
+        <div class="form-group full-width comunitario-check">
             <label for="hu03-comunitario">
               <input type="checkbox" id="hu03-comunitario">
               Inscribir como animal comunitario
@@ -181,9 +181,9 @@
         </div>
 
         <div id="hu03-desplegable" class="hidden">
-          <div class="alerta" style="background-color: #f8fafc; border: 1px solid #94a3b8; color: #1e293b; margin-top: 0; margin-bottom: 1.25rem;">
+          <div class="alerta requisitos-comunitarios">
             <strong>Requisitos de inscripción comunitaria:</strong>
-            <ul style="margin-left: 1.25rem; margin-top: 0.35rem;">
+            <ul>
               <li>El responsable debe ser <strong>mayor de edad</strong> y no tener prohibición de tenencia.</li>
               <li>No se exige contrato de propiedad.</li>
               <li>Es obligatorio indicar el <strong>sector geográfico o sede de la junta de vecinos</strong> donde habita el animal.</li>
@@ -219,7 +219,7 @@
             </div>
             <div class="form-group">
               <label for="hu03-raza-observada">Raza observada (si es mestizo)</label>
-              <input type="text" id="hu03-raza-observada" maxlength="30" placeholder="Ej: Mestizo mediano pelaje negro">
+              <input type="text" id="hu03-raza-observada" maxlength="50" placeholder="Ej: Mestizo mediano pelaje negro">
             </div>
 
             <div class="form-group">
@@ -299,12 +299,12 @@
       </section>
 
       <div class="card">
-        <h2>HU-05 · Consulta Estandarizada de Animales</h2>
+        <h2>Consulta Estandarizada de Animales</h2>
         <p class="help-text">Consulte la ficha estandarizada de un animal por su identificador o liste los animales accesibles según su perfil.</p>
 
         <form id="form-hu05-buscar" class="form-grid">
           <div class="form-group">
-            <label for="hu05-animal-id">Identificador (animalId)</label>
+            <label for="hu05-animal-id">Identificador</label>
             <input type="text" id="hu05-animal-id" maxlength="8" placeholder="Ej: A-000001" required>
           </div>
           <div class="form-actions">

@@ -33,7 +33,7 @@ document.getElementById('form-hu01').addEventListener('submit', async (e) => {
       return;
     }
 
-    mostrarAlerta(alerta, `Tutor registrado exitosamente (HTTP ${res.status})`, false);
+    mostrarAlerta(alerta, `Tutor registrado exitosamente.`, false);
     preJson.textContent = JSON.stringify(data, null, 2);
     cajaResultado.classList.remove('hidden');
   } catch (err) {
